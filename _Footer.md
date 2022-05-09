@@ -1,1 +1,1 @@
-Made by [🚀 JustinLung](https://github.com/JustinLung)
+Made by [JustinLung](https://github.com/JustinLung)
