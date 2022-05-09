@@ -6,6 +6,8 @@ Verder heb ik een aantal [Code Conventions](https://github.com/JustinLung/perfor
 ## 📱 Progressive Web App
 Met behulp van de Service Worker en Workbox, heb ik van de applicatie een pwa gemaakt. Hierbij heb ik een script geschreven om te kijken of service worker wel geschikt is voor je browser. Als dit het geval is, registreer dan een Service Worker.
 
+![PwA](https://github.com/JustinLung/performance-matters-companion-app/blob/main/docs/pwa-mijnhva.png?raw=true)
+
 ```js
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
