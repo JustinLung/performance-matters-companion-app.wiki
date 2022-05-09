@@ -23,5 +23,31 @@ Met behulp van de Service Worker en Workbox, heb ik van de applicatie een pwa ge
     }
 ```
 
+Verder heb ik een caching strategie gebruikt met behulp van [workbox](https://developers.google.com/web/tools/workbox). Hierbij werkt de applicatie nu ook offline.
+
+## 🦈 Compressie & Perfomance
+Met behulp van [PostCSS](https://postcss.org/), [CSSNANO](https://cssnano.co/) en [AutoPrefixer](https://github.com/postcss/autoprefixer), heb ik de CSS verkleint. Hierdoor laadt de applicatie sneller. 
+
+```js
+// CSS minifier
+fs.readFile(cssInput, (err, buffer) => {
+  postcss([autoprefixer, cssnano])
+    .process(buffer, {
+      from: cssInput,
+      to: cssOutput,
+    })
+    .then((result) => {
+      fs.writeFile(
+        cssOutput,
+        result.css,
+        () => true
+      )
+    })
+})
+```
+
+Verder heb ik ook bronnen zoals [Express Compression](http://expressjs.com/en/resources/middleware/compression.html) en [Cache Headers in Express](https://regbrain.com/article/cache-headers-express-js) gebruikt om de applicatie te optimaliseren.
+
+Na de bouwfase ben ik verder gegaan naar de testfase.
 
 
