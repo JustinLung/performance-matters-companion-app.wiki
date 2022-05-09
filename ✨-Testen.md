@@ -60,8 +60,7 @@ Als de CLS een matige score heeft, kan je deze verbeteren, door afbeeldingen een
 Hierbij wordt de CLS een score van  0,008 gegeven.
 
 ## 🐼 Performance & TinyPNG
-Met behulp van [TinyPNG](https://tinypng.com/), heb ik de images die verkleind kunnen worden, verkleind, zodat de applicatie nog sneller kan laden. Hieronder zie je een before & after van de geheugen die er wordt ingeladen.
-
+Met behulp van [TinyPNG](https://tinypng.com/), heb ik de images die verkleind kunnen worden, verkleind, zodat de applicatie nog sneller kan laden. Hieronder zie je een before & after van de geheugen die er wordt ingeladen (Dit is een test zonder caching).
 **Before** 
 ![Network Before](https://github.com/JustinLung/performance-matters-companion-app/blob/main/docs/before.png?raw=true)
 
