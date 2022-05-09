@@ -59,5 +59,13 @@ Als de CLS een matige score heeft, kan je deze verbeteren, door afbeeldingen een
 
 Hierbij wordt de CLS een score van  0,008 gegeven.
 
+## 🐼 Performance & TinyPNG
+
+**Before**
+![Network Before](https://github.com/JustinLung/performance-matters-companion-app/blob/main/docs/before.png?raw=true)
+
+**After**
+![Network After](https://github.com/JustinLung/performance-matters-companion-app/blob/main/docs/after.png?raw=true)
+
 ## 🔨 Bouwfase
 Om meer te weten te komen, hoe ik de performance van de applicatie heb verbeterd, kun je lezen in de [bouwpagina](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%94%A8-Bouwen).
