@@ -11,4 +11,3 @@
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/DaanKorver/JustinLung/performance-matters-companion-app)
 - [📗 Issues](https://github.com/DaanKorver/JustinLung/performance-matters-companion-app/issues)
-- [📂 Github Projects](https://github.com/JustinLung/performance-matters-companion-app/projects/1)
