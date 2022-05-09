@@ -1,4 +1,4 @@
-✨ Welcome to the wiki!
+✨ Welcome to the performance-matters-companion-app wiki!
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%91%80-Analyse)
