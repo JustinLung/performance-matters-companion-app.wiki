@@ -58,3 +58,6 @@ Hierbij wordt de site een tijd van 0,7 s gegeven.
 Als de CLS een matige score heeft, kan je deze verbeteren, door afbeeldingen een width en een height te geven. (Vooral de de hero-image en de project thumbnails moet dit gedaan worden)
 
 Hierbij wordt de CLS een score van  0,008 gegeven.
+
+## 🔨 Bouwfase
+Om meer te weten te komen, hoe ik de performance van de applicatie heb verbeterd, kun je lezen in de [bouwpagina](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%94%A8-Bouwen).
