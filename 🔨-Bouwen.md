@@ -1,7 +1,7 @@
 Tijdens de bouwfase, heb ik me gefocust op het renderen op de server. Dit heb ik gedaan met behulp van NodeJS, Express en EJS. Verder heb ik de applicatie een PwA (Progressive Web App) ervan gemaakt. 
 
-## Code Conventions
-Verder heb ik een aantal [💻 Code Conventions](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%92%BB-Code-conventies) opgesteld.
+## 💻 Code Conventions
+Verder heb ik een aantal [Code Conventions](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%92%BB-Code-conventies) opgesteld. Deze is te zien op de Code Conventions pagina.
 
 ## 📱 Progressive Web App
 Met behulp van de Service Worker en Workbox, heb ik van de applicatie een pwa gemaakt. Hierbij heb ik een script geschreven om te kijken of service worker wel geschikt is voor je browser. Als dit het geval is, registreer dan een Service Worker.
