@@ -7,6 +7,6 @@
 - [💻 Code conventies](https://github.com/JustinLung/performance-matters-companion-app/wiki/%F0%9F%92%BB-Code-conventies)
 
 ## 🚀 Repository
-- [💻 Code](https://github.com/DaanKorver/JustinLung/performance-matters-companion-app)
-- [📗 Issues](https://github.com/DaanKorver/JustinLung/performance-matters-companion-app/issues)
+- [💻 Code](https://github.com/JustinLung/performance-matters-companion-app)
+- [📗 Issues](https://github.com/JustinLung/performance-matters-companion-app/issues)
 - [📂 Github Projects](https://github.com/JustinLung/performance-matters-companion-app/projects/1) 
